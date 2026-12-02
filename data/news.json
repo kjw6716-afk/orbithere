@@ -90,7 +90,10 @@
       "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
       "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
       "publishedAt": "2026-12-02T17:55:37Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "NASA 데이터는 캘리포니아 해안선에서 El Niño의 Kelvin 파도를 캡처합니다.",
+      "titleKoDraftOriginal": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "b71681db2cca441f",
