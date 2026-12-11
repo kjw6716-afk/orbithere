@@ -90,7 +90,10 @@
       "title": "AST SpaceMobile and AT&T Advance U.S. Service Readiness with Seamless Voice and Data Handoff Integration",
       "url": "https://feeds.issuerdirect.com/news-release.html?newsid=7008459359228897&symbol=ASTS",
       "publishedAt": "2026-12-11T17:15:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "AST SpaceMobile 및 AT&T는 Seamless Voice 및 Data Handoff 통합을 통해 미국 서비스 준비를 진행합니다.",
+      "titleKoDraftOriginal": "AST SpaceMobile and AT&T Advance U.S. Service Readiness with Seamless Voice and Data Handoff Integration",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "9bc90a2da729870e",
