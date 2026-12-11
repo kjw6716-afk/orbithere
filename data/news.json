@@ -90,7 +90,10 @@
       "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
       "publishedAt": "2026-12-10T09:40:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "도착 : BepiColombo는 화성에서 첫 번째 두 개의 우주선 임무가됩니다.",
+      "titleKoDraftOriginal": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "fbbe641cf3208741",
@@ -98,7 +101,10 @@
       "title": "Latest updates: BepiColombo's arrival at Mercury",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
       "publishedAt": "2026-12-09T17:00:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "최신 업데이트 : Mercury에 BepiColombo의 도착",
+      "titleKoDraftOriginal": "Latest updates: BepiColombo's arrival at Mercury",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "c4a137dd54a87fa5",
@@ -106,7 +112,10 @@
       "title": "First images from Roman space telescope unveiled",
       "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
       "publishedAt": "2026-12-08T08:00:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "로마 우주 망원경의 첫 사진이 공개되었습니다.",
+      "titleKoDraftOriginal": "First images from Roman space telescope unveiled",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "43b2c7991dffb859",
@@ -114,7 +123,10 @@
       "title": "BepiColombo orbiters to separate on 9–10 December",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
       "publishedAt": "2026-12-04T08:05:56Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "BepiColombo 궤도는 12월 9일부터 10일까지 분리됩니다.",
+      "titleKoDraftOriginal": "BepiColombo orbiters to separate on 9–10 December",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "89b0aceb7468e661",
@@ -141,7 +153,10 @@
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "publishedAt": "2026-12-02T09:00:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "가야가 우리 은하와 그 밖의 2억 개의 별의 지도를 공개합니다.",
+      "titleKoDraftOriginal": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "be25100da0168622",
@@ -149,7 +164,10 @@
       "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
       "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
       "publishedAt": "2026-11-26T12:39:02Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "라이브 보기: 가야가 우주 데이터의 가장 큰 금 광산을 발표",
+      "titleKoDraftOriginal": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "26127cd1ef977321",
@@ -157,7 +175,10 @@
       "title": "Meet the winners of Plato’s Find-a-New-Earth Art Challenge",
       "url": "https://www.esa.int/articles/about-us/directorates/science/plato/meet-the-winners-of-plato-s-find-a-new-earth-art-challenge",
       "publishedAt": "2026-11-24T10:21:57Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "플라토의 Find-a-New-Earth 아트 도전의 우승자를 만나십시오.",
+      "titleKoDraftOriginal": "Meet the winners of Plato’s Find-a-New-Earth Art Challenge",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "55ba7087d6ed3460",
@@ -165,7 +186,10 @@
       "title": "Euclid breaks own quasar record by 40 million years",
       "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
       "publishedAt": "2026-11-24T08:00:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "유클리드는 40백만 년 동안 자신의 쿼사르 기록을 깨고 있습니다.",
+      "titleKoDraftOriginal": "Euclid breaks own quasar record by 40 million years",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "b71681db2cca441f",
