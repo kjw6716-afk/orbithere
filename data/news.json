@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-10T09:58:28Z",
+  "checkedAt": "2026-12-11T00:04:28Z",
   "sources": [
     {
       "id": "kasi",
@@ -8,9 +8,9 @@
       "language": "ko",
       "feed": "https://www.kasi.re.kr/rss/newsMaterial",
       "home": "https://www.kasi.re.kr/kor/publication/post/newsMaterial",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
       "status": "ok",
-      "lastSuccessfulAt": "2026-12-10T09:58:28Z"
+      "lastSuccessfulAt": "2026-12-11T00:04:28Z"
     },
     {
       "id": "nasa",
@@ -18,7 +18,7 @@
       "language": "en",
       "feed": "https://www.nasa.gov/centers-and-facilities/jpl/feed/",
       "home": "https://www.nasa.gov/centers-and-facilities/jpl/",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-12-07T08:58:14Z"
     },
@@ -28,9 +28,9 @@
       "language": "en",
       "feed": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
       "home": "https://www.esa.int/Science_Exploration/Space_Science",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
-      "status": "unavailable",
-      "lastSuccessfulAt": "2026-11-04T16:36:15Z"
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
+      "status": "ok",
+      "lastSuccessfulAt": "2026-12-11T00:04:28Z"
     },
     {
       "id": "spacex",
@@ -38,7 +38,7 @@
       "language": "en",
       "feed": "https://www.spacex.com/updates",
       "home": "https://www.spacex.com/updates",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-14T14:31:40Z"
     },
@@ -48,7 +48,7 @@
       "language": "ko",
       "feed": "https://starlink.com/kr/updates",
       "home": "https://starlink.com/kr/updates",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-14T14:31:40Z"
     },
@@ -58,7 +58,7 @@
       "language": "en",
       "feed": "https://rocketlabcorp.com/updates/",
       "home": "https://rocketlabcorp.com/updates/",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-02T00:41:21Z"
     },
@@ -68,9 +68,9 @@
       "language": "en",
       "feed": "https://investors.ast-science.com/press-releases",
       "home": "https://investors.ast-science.com/press-releases",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
       "status": "ok",
-      "lastSuccessfulAt": "2026-12-10T09:58:28Z"
+      "lastSuccessfulAt": "2026-12-11T00:04:28Z"
     },
     {
       "id": "firefly",
@@ -78,12 +78,44 @@
       "language": "en",
       "feed": "https://fireflyspace.com/news/",
       "home": "https://fireflyspace.com/news/",
-      "lastCheckedAt": "2026-12-10T09:58:28Z",
+      "lastCheckedAt": "2026-12-11T00:04:28Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-14T14:31:40Z"
     }
   ],
   "items": [
+    {
+      "id": "9bc90a2da729870e",
+      "source": "esa",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "publishedAt": "2026-12-10T09:40:00Z",
+      "language": "en"
+    },
+    {
+      "id": "fbbe641cf3208741",
+      "source": "esa",
+      "title": "Latest updates: BepiColombo's arrival at Mercury",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "publishedAt": "2026-12-09T17:00:00Z",
+      "language": "en"
+    },
+    {
+      "id": "c4a137dd54a87fa5",
+      "source": "esa",
+      "title": "First images from Roman space telescope unveiled",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+      "publishedAt": "2026-12-08T08:00:00Z",
+      "language": "en"
+    },
+    {
+      "id": "43b2c7991dffb859",
+      "source": "esa",
+      "title": "BepiColombo orbiters to separate on 9–10 December",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+      "publishedAt": "2026-12-04T08:05:56Z",
+      "language": "en"
+    },
     {
       "id": "89b0aceb7468e661",
       "source": "kasi",
@@ -102,6 +134,38 @@
       "titleKoDraft": "NASA 데이터는 캘리포니아 해안선에서 El Niño의 Kelvin 파도를 캡처합니다.",
       "titleKoDraftOriginal": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
       "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
+    },
+    {
+      "id": "0125f82617943e2f",
+      "source": "esa",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "publishedAt": "2026-12-02T09:00:00Z",
+      "language": "en"
+    },
+    {
+      "id": "be25100da0168622",
+      "source": "esa",
+      "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
+      "publishedAt": "2026-11-26T12:39:02Z",
+      "language": "en"
+    },
+    {
+      "id": "26127cd1ef977321",
+      "source": "esa",
+      "title": "Meet the winners of Plato’s Find-a-New-Earth Art Challenge",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/plato/meet-the-winners-of-plato-s-find-a-new-earth-art-challenge",
+      "publishedAt": "2026-11-24T10:21:57Z",
+      "language": "en"
+    },
+    {
+      "id": "55ba7087d6ed3460",
+      "source": "esa",
+      "title": "Euclid breaks own quasar record by 40 million years",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
+      "publishedAt": "2026-11-24T08:00:00Z",
+      "language": "en"
     },
     {
       "id": "b71681db2cca441f",
@@ -252,17 +316,6 @@
       "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
-      "id": "e0d9543d681c95d9",
-      "source": "esa",
-      "title": "Ghostly Cat’s Head Nebula lurks within sight of Hubble and Webb",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Webb/Ghostly_Cat_s_Head_Nebula_lurks_within_sight_of_Hubble_and_Webb",
-      "publishedAt": "2026-10-29T14:00:00Z",
-      "language": "en",
-      "titleKoDraft": "영적 고양이의 머리 구름이 허블과 웨브의 시선 속에서 흐르고 있다.",
-      "titleKoDraftOriginal": "Ghostly Cat’s Head Nebula lurks within sight of Hubble and Webb",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
       "id": "2d88ce8f7f5eb856",
       "source": "nasa",
       "title": "Caltech Names Artemis II Commander Reid Wiseman as NASA JPL Deputy",
@@ -337,17 +390,6 @@
       "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
-      "id": "29a4ffbe1d32dba8",
-      "source": "esa",
-      "title": "Stars brewing in a nebulous cauldron",
-      "url": "https://www.esa.int/ESA_Multimedia/Images/2026/10/Stars_brewing_in_a_nebulous_cauldron",
-      "publishedAt": "2026-10-22T08:00:00Z",
-      "language": "en",
-      "titleKoDraft": "별들이 구름 속에서 술을 마신다",
-      "titleKoDraftOriginal": "Stars brewing in a nebulous cauldron",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
       "id": "a51b31652d0be7c6",
       "source": "nasa",
       "title": "NASA JPL Looks to Next 90 Years of Innovation, Exploration",
@@ -392,39 +434,6 @@
       "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
-      "id": "96e26a5e582ff203",
-      "source": "esa",
-      "title": "MMX lifts off to Mars’s moon Phobos",
-      "url": "https://www.esa.int/ESA_Multimedia/Images/2026/10/MMX_lifts_off_to_Mars_s_moon_Phobos",
-      "publishedAt": "2026-10-20T07:00:00Z",
-      "language": "en",
-      "titleKoDraft": "MMX는 화성의 달 Phobos에 올라갑니다.",
-      "titleKoDraftOriginal": "MMX lifts off to Mars’s moon Phobos",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
-      "id": "0502a592ce1ff45a",
-      "source": "esa",
-      "title": "Celebrating BepiColombo, three words at a time",
-      "url": "https://www.esa.int/ESA_Multimedia/Videos/2026/10/Celebrating_BepiColombo_three_words_at_a_time",
-      "publishedAt": "2026-10-19T15:00:00Z",
-      "language": "en",
-      "titleKoDraft": "BepiColombo 축하, 한 번에 세 단어",
-      "titleKoDraftOriginal": "Celebrating BepiColombo, three words at a time",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
-      "id": "3f74e87dc29c538b",
-      "source": "esa",
-      "title": "Euclid discovers new comet",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Euclid/Euclid_discovers_new_comet",
-      "publishedAt": "2026-10-19T12:00:00Z",
-      "language": "en",
-      "titleKoDraft": "유클리드가 새로운 코메트를 발견했다.",
-      "titleKoDraftOriginal": "Euclid discovers new comet",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
       "id": "71e3666d6ea1cda6",
       "source": "ast",
       "title": "AST SpaceMobile Advances Space-Based Cellular Broadband in Europe in Collaboration with European Mobile Network Operator Partners",
@@ -433,17 +442,6 @@
       "language": "en",
       "titleKoDraft": "AST SpaceMobile은 유럽 모바일 네트워크 운영 파트너와 협력하여 우주 기반 세포 광대역을 유럽에서 발전시킵니다.",
       "titleKoDraftOriginal": "AST SpaceMobile Advances Space-Based Cellular Broadband in Europe in Collaboration with European Mobile Network Operator Partners",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
-      "id": "1e40dde2aa992295",
-      "source": "esa",
-      "title": "Where winds blow and lava flows",
-      "url": "https://www.esa.int/ESA_Multimedia/Images/2026/10/Where_winds_blow_and_lava_flows",
-      "publishedAt": "2026-10-14T09:00:00Z",
-      "language": "en",
-      "titleKoDraft": "바람이 흐르고 라바가 흐르는 곳",
-      "titleKoDraftOriginal": "Where winds blow and lava flows",
       "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
@@ -458,34 +456,12 @@
       "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
-      "id": "9216e6cae5d0a88a",
-      "source": "esa",
-      "title": "Mars moon lander set to launch on 19 October",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_moon_lander_set_to_launch_on_19_October",
-      "publishedAt": "2026-10-13T12:00:00Z",
-      "language": "en",
-      "titleKoDraft": "화성 달 착륙기(Mars Moon Lander)는 10월 19일에 출시될 예정이다.",
-      "titleKoDraftOriginal": "Mars moon lander set to launch on 19 October",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
       "id": "e6d0af61b91b8d38",
       "source": "kasi",
       "title": "천문연, 유럽과 손잡고 목성 탐사선 정밀 추적 나선다",
       "url": "https://www.kasi.re.kr/kor/post/newsMaterial/32472",
       "publishedAt": "2026-10-13T00:00:00Z",
       "language": "ko"
-    },
-    {
-      "id": "f433a319fc4cd0e6",
-      "source": "esa",
-      "title": "Solar Orbiter tracks origin of mysterious magnetic switchbacks",
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_tracks_origin_of_mysterious_magnetic_switchbacks",
-      "publishedAt": "2026-10-08T09:00:00Z",
-      "language": "en",
-      "titleKoDraft": "태양 궤도는 신비한 자기 스위치의 기원을 추적합니다.",
-      "titleKoDraftOriginal": "Solar Orbiter tracks origin of mysterious magnetic switchbacks",
-      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "28d3d8659198da22",
