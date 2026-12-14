@@ -90,7 +90,10 @@
       "title": "How did a secret dust help blindly test BepiColombo’s instruments?",
       "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/how-did-a-secret-dust-help-blindly-test-bepicolombo-s-instruments",
       "publishedAt": "2026-12-14T14:00:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "어떻게 비밀 먼지가 BepiColombo의 도구를 눈에 띄게 테스트하는 데 도움이되었습니까?",
+      "titleKoDraftOriginal": "How did a secret dust help blindly test BepiColombo’s instruments?",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "cb2442393ae80651",
