@@ -90,7 +90,10 @@
       "title": "AST SpaceMobile and FirstNet®, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice and Data Handoff Integration",
       "url": "https://feeds.issuerdirect.com/news-release.html?newsid=6400311161027976&symbol=ASTS",
       "publishedAt": "2026-12-16T20:00:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "AST SpaceMobile 및 FirstNet®는 AT&T Advance Public Safety Service 준비와 함께 구축되었으며 Seamless Voice 및 Data Handoff 통합을 제공합니다.",
+      "titleKoDraftOriginal": "AST SpaceMobile and FirstNet®, Built with AT&T Advance Public Safety Service Readiness with Seamless Voice and Data Handoff Integration",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "2939a778377f153a",
