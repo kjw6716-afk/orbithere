@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-17T00:55:02Z",
+  "checkedAt": "2026-12-17T02:49:54Z",
   "sources": [
     {
       "id": "kasi",
@@ -8,9 +8,9 @@
       "language": "ko",
       "feed": "https://www.kasi.re.kr/rss/newsMaterial",
       "home": "https://www.kasi.re.kr/kor/publication/post/newsMaterial",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "ok",
-      "lastSuccessfulAt": "2026-12-17T00:55:02Z"
+      "lastSuccessfulAt": "2026-12-17T02:49:54Z"
     },
     {
       "id": "nasa",
@@ -18,7 +18,7 @@
       "language": "en",
       "feed": "https://www.nasa.gov/centers-and-facilities/jpl/feed/",
       "home": "https://www.nasa.gov/centers-and-facilities/jpl/",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-12-07T08:58:14Z"
     },
@@ -28,9 +28,9 @@
       "language": "en",
       "feed": "https://www.esa.int/rssfeed/Our_Activities/Space_Science",
       "home": "https://www.esa.int/Science_Exploration/Space_Science",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "ok",
-      "lastSuccessfulAt": "2026-12-17T00:55:02Z"
+      "lastSuccessfulAt": "2026-12-17T02:49:54Z"
     },
     {
       "id": "spacex",
@@ -38,7 +38,7 @@
       "language": "en",
       "feed": "https://www.spacex.com/updates",
       "home": "https://www.spacex.com/updates",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-14T14:31:40Z"
     },
@@ -48,7 +48,7 @@
       "language": "ko",
       "feed": "https://starlink.com/kr/updates",
       "home": "https://starlink.com/kr/updates",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-14T14:31:40Z"
     },
@@ -58,7 +58,7 @@
       "language": "en",
       "feed": "https://rocketlabcorp.com/updates/",
       "home": "https://rocketlabcorp.com/updates/",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-02T00:41:21Z"
     },
@@ -68,9 +68,9 @@
       "language": "en",
       "feed": "https://investors.ast-science.com/press-releases",
       "home": "https://investors.ast-science.com/press-releases",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "ok",
-      "lastSuccessfulAt": "2026-12-17T00:55:02Z"
+      "lastSuccessfulAt": "2026-12-17T02:49:54Z"
     },
     {
       "id": "firefly",
@@ -78,12 +78,20 @@
       "language": "en",
       "feed": "https://fireflyspace.com/news/",
       "home": "https://fireflyspace.com/news/",
-      "lastCheckedAt": "2026-12-17T00:55:02Z",
+      "lastCheckedAt": "2026-12-17T02:49:54Z",
       "status": "unavailable",
       "lastSuccessfulAt": "2026-11-14T14:31:40Z"
     }
   ],
   "items": [
+    {
+      "id": "9bdc236334860c00",
+      "source": "kasi",
+      "title": "국내 최대 광학망원경에 ‘적응광학’ 첫 적용… 별 영상 3배 선명해져",
+      "url": "https://www.kasi.re.kr/kor/post/newsMaterial/32524",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "language": "ko"
+    },
     {
       "id": "66f40bc83c80d57d",
       "source": "ast",
@@ -620,14 +628,6 @@
       "titleKoDraft": "Firefly Aerospace는 우주선 생산을 가속화하기 위해 새로운 청소실을 완성합니다.",
       "titleKoDraftOriginal": "Firefly Aerospace Completes New Cleanroom to Accelerate Spacecraft Production",
       "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
-    },
-    {
-      "id": "0717cb78f1678f1b",
-      "source": "kasi",
-      "title": "은하 사이를 떠도는 희미한 별빛으로 암흑물질의 정체를 묻다",
-      "url": "https://www.kasi.re.kr/kor/post/newsMaterial/32456",
-      "publishedAt": "2026-09-15T00:00:00Z",
-      "language": "ko"
     },
     {
       "id": "810b29d157fa3ef5",
