@@ -90,7 +90,10 @@
       "title": "Evidence stacks up: Webb details some of first stars to form",
       "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
       "publishedAt": "2026-12-18T13:00:00Z",
-      "language": "en"
+      "language": "en",
+      "titleKoDraft": "증거가 쌓여있다 : 웹 세부 사항 일부 첫 번째 별을 형성",
+      "titleKoDraftOriginal": "Evidence stacks up: Webb details some of first stars to form",
+      "titleKoDraftModel": "facebook/m2m100_418M@55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636"
     },
     {
       "id": "9bdc236334860c00",
